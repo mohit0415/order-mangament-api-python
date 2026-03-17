@@ -10,5 +10,9 @@ def main():
     print("Hello from order-mangament-api-python!")
     app.include_router(order_manage_router)
 
+    # include other routers if needed
+
+    print("Other routers if required..")
+
 if __name__ == "__main__":
     main()
