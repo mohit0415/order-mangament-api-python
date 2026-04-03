@@ -1,0 +1,3 @@
+class ValueExceptions(Exception):
+    pass
+
